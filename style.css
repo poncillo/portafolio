@@ -1,0 +1,680 @@
+header {
+    background-color: #000000;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 0px;
+    height: auto; 
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000; 
+    padding-bottom: 10px; 
+}
+
+body {
+    background-color: white;
+}
+
+body h1 {
+    font-family: 'usuzi';
+    font-size: 30px;
+    color: black;
+}
+
+body h2 {
+    font-family: 'usuzi';
+    font-size: 30px;
+    color: black;
+}
+
+body p {
+    font-family: 'Josefin Sans';
+    font-size: 15px;
+    color: #000000;
+}
+
+.header-content {
+    display: flex;
+    align-items: center; /* Alinea los elementos verticalmente */
+    justify-content: flex-start; /* Alinea los elementos horizontalmente a la izquierda */
+    flex-direction: column; /* Cambia la dirección del flexbox a columnas */
+    padding-top: 20px; /* Ajusta el espaciado superior */
+    padding-bottom: 20px; /* Ajusta el espaciado inferior */
+}
+
+.welcome-container h1,
+.welcome-container h2 {
+    font-family: 'usuzi';
+    font-size: 30px;
+    color: white;
+}
+
+.welcome-container p {
+    font-family: 'Typo Formal Demo';
+    font-size: 15px;
+    color: white;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+}
+
+.header-title img {
+    margin-right: 10px;
+}
+
+.header-content h1 {
+    font-family: 'Usuzi';
+    font-size: 30px;
+    margin: 0;
+}
+
+.header-content p {
+    font-family: 'TodaySB-CapExtLig';
+    font-size: 15px;
+    color: #ffffff;
+}
+
+.stickynav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #000000;
+    border-bottom: 2px solid #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.stickynav a {
+    font-family: 'TodaySB-CapExtLig';
+    color: white;
+    text-decoration: none;
+}
+
+/* Estilo para todos los enlaces cuando se seleccionan */
+a:active {
+    color: red;
+}
+
+/* Estilo para todos los enlaces cuando se seleccionan */
+.buttons a:active {
+    color: red;
+}
+
+/* Estilo para todos los enlaces cuando tienen el foco */
+.buttons a:focus {
+    color: red;
+}
+
+/* Estilo para todos los enlaces cuando el puntero del ratón está encima */
+.buttons a:hover {
+    color: red;
+}
+
+.stickynav a:active {
+    color: red;
+}
+
+.stickynav a:focus {
+    color: red;
+}
+
+.stickynav a:hover {
+    color: red;
+}
+
+.buttons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.buttons a {
+    margin-left: 45px; /* Ajusta el espacio entre los botones */
+    font-family: 'usuzi';
+    text-decoration: none;
+}
+
+.login {
+    background-color: #000000; 
+    color: #ffffff;
+    margin-left: 0 px; 
+    padding: 2.5px 6px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 18px;
+}
+.signup {
+    background-color: #000000; 
+    color: #fff;
+    margin-right: 10px;
+    margin-left: 10px; 
+    padding: 2.5px 6px;
+    border: 2px transparent solid;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 18px;
+}
+.logout {
+    background-color: #ff0000; 
+    color: #fff;
+    margin-right: 10px;
+    margin-left: 10px; 
+    padding: 2.5px 6px;
+    border: 2px transparent solid;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 18px;
+}
+.vip {
+    background-color: #e9aa0a; 
+    color: #fff;
+    margin-right: 70px;
+    padding: 4px 8px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none; 
+    font-size: 23px; 
+}
+
+.merch-container h2 {
+    font-family: 'usuzi';
+    font-size: 30px;
+    color: black;
+}
+
+.merch-container p {
+    font-family: 'corbel';
+    font-size: 10px;
+    color: #000000;
+}
+
+.carousel-caption h3 {
+    color: white;
+    font-size: 35px;
+    font-family: 'usuzi';
+}
+
+.carousel-caption p {
+    color: white; /* Cambiar el color del texto a blanco */
+    font-size: 15px; /* Cambiar el tamaño de la fuente a 15px */
+    font-family: 'Josefin Sans Light'; /* Cambiar la familia de la fuente */
+}
+
+.productos-container {
+    margin-left: 10px;
+    margin-block-end: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Distribución de columnas */
+    gap: 20px; /* Espacio entre productos */
+}
+
+.producto {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden; /* Evitar que la imagen sobresalga del contenedor */
+}
+
+.producto img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 1px solid #ccc; /* Línea divisoria */
+}
+
+.info {
+    padding: 10px;
+    background-color: #fff;
+}
+
+.info p {
+    margin: 5px 0;
+    font-family: 'Josefin Sans';
+    font-size: 15px;
+    color: #000000;
+}
+
+
+footer {
+    background-color: #000000;
+    padding: 20px;
+}
+
+footer h2 {
+    font-family: 'USUZI';
+    color: #ffffff;
+    font-size: 20px;
+}
+footer p {
+    font-family: 'Avenir Next LT Pro';
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-container label {
+    font-family: 'Typo Formal Demo';
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.footer-container > div {
+    flex: 1;
+    margin: 0 10px; 
+}
+
+.footer-container p {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-family: 'Corbel';
+}
+
+.followus h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.icon-container {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-bottom: 3px;
+}
+
+.footer-container input {
+    width: calc (100% - 20px);
+    padding: 5px;
+    margin-bottom: 10px;
+    font-family: 'Typo Formal Demo';
+}
+
+.footer-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #93B1A6;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-family: 'Typo Formal Demo';
+}
+
+.footer-container address {
+    margin-bottom: 10px;
+}
+
+.footer-container img {
+    width: 30px; 
+    margin-right: 10px; 
+}
+
+.icon-container a:focus img,
+.icon-container a:active img,
+.icon-container a:hover img {
+    filter: brightness(50%) hue-rotate(0deg) saturate(1000%);
+}
+
+.social-media {
+    text-align: center;
+}
+
+.social-list {
+    list-style-type: none; /* Eliminar viñetas de lista */
+    padding: 0; /* Eliminar espaciado de lista */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas de igual ancho */
+    grid-gap: 20px; /* Espacio entre iconos */
+}
+
+.icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-container img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilos para la sección de habilidades */
+#skills {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.skills-container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#skills h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-family: 'usuzi';
+}
+
+#skills p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    font-family: 'Josefin Sans';
+}
+
+.skill {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 0 20px;
+}
+
+.skill-name {
+    flex: 1;
+    text-align: left;
+    font-size: 18px;
+    font-family: 'usuzi';
+}
+
+.skill-bar {
+    flex: 3;
+    background-color: #ccc;
+    border-radius: 5px;
+    margin: 0 10px;
+    overflow: hidden;
+    position: relative;
+    height: 20px;
+}
+
+.skill-percentage {
+    background-color: #7A0008; /* Color de la barra de progreso */
+    height: 100%;
+    width: 0;
+    border-radius: 5px;
+    position: relative;
+    transition: width 1s ease-in-out;
+}
+
+.skill p {
+    flex: 1;
+    text-align: right;
+    margin: 0;
+    font-size: 18px;
+    font-family: 'usuzi';
+}
+
+#education {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.education-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* Espacio entre los bloques de educación */
+    padding: 0 20px;
+}
+
+.education-item {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px; /* Ancho de cada bloque */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.education-item h3 {
+    font-size: 24px;
+    margin-top: 0;
+    font-family: 'usuzi';
+}
+
+.education-item h4 {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 10px;
+    font-family: 'Josefin Sans';
+}
+
+.education-item p {
+    font-size: 15px;
+    color: #333;
+    font-family: 'Josefin Sans';
+}
+
+/* Home Section */
+.home-section {
+    padding: 50px;
+    text-align: center;
+    background-color: #f9f9f9; /* Puedes cambiar el color de fondo si lo deseas */
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 20px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative; /* Agrega esta línea para posicionar la imagen relativamente */
+}
+
+.text-container {
+    flex: 1;
+    text-align: left;
+}
+
+.text-container h2 {
+    font-size: 30px;
+    font-family: 'usuzi';
+    color: black;
+}
+
+.text-container p {
+    font-size: 15px;
+    font-family: 'Josefin Sans';
+    color: #000000;
+}
+
+.text-container button {
+    margin: 5px;
+}
+
+.image-container {
+    flex: 0 0 150px; /* Ajusta el tamaño del contenedor de la imagen */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute; /* Cambia a posición absoluta para ajustar la ubicación */
+    top: 10px; /* Ajusta la distancia desde la parte superior */
+    right: 20px; /* Ajusta la distancia desde el borde derecho */
+}
+
+.image-container img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Hace que la imagen sea circular */
+    object-fit: cover; /* Asegura que la imagen se ajuste bien dentro del círculo */
+    border: 3px solid #000000; /* Opcional: agregar un borde a la imagen */
+}
+
+
+/*Finish Home Section*/
+
+/* Adaptar el diseño para pantallas más pequeñas */
+@media (max-width: 767px) {
+    .education-item {
+        width: 100%; /* Ocupa todo el ancho en pantallas pequeñas */
+    }
+}
+
+@media (max-width: 767px) {
+    .skill {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .skill-name, .skill p {
+        text-align: left;
+        margin-bottom: 5px;
+
+    .skill-bar {
+            margin: 0;
+        }
+    }
+}
+/* General Styles (Responsive Part) */
+/* PC's standard*/
+/* Tablet */
+@media (max-width: 991px) and (min-width: 768px) {
+    /* Header */
+    .header-content {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .header-title img {
+        width: 120px;
+        height: auto;
+    }
+    .header-content h1 {
+        font-size: 30px;
+    }
+    .header-content p {
+        font-size: 18px;
+    }
+    /* Botones */
+    .buttons {
+        top: 15px;
+        right: 15px;
+    }
+    .buttons a {
+        margin-left: 12px;
+        font-size: 15px;
+    }
+    /* Navbar */
+    .stickynav {
+        display: block;
+        justify-content: space-between;
+    }
+    /* Contenido principal */
+    .carousel-caption h3 {
+        font-size: 30px;
+    }
+    .carousel-caption p {
+        font-size: 16px;
+    }
+    .merch-container h2 {
+        font-size: 30px;
+    }
+    .merch-container p {
+        font-size: 14px;
+    }
+    .productos-container {
+        gap: 20px;
+    }
+    .info p {
+        font-size: 14px;
+    }
+    #about_us p {
+        font-size: 14px;
+    }
+    footer h2 {
+        font-size: 20px;
+    }
+    footer p {
+        font-size: 14px;
+    }
+}
+/* Smartphone */
+@media (max-width: 767px) {
+    /* Header */
+    .header-content {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .header-title img {
+        width: 100px;
+        height: auto;
+    }
+    .header-content h1 {
+        font-size: 24px;
+    }
+    .header-content p {
+        font-size: 16px;
+    }
+
+    /* Botones */
+    .buttons {
+        top: 7.5px;
+        right: 7.5px;
+    }
+    .buttons a {
+        font-size: 10px; /* Tamaño de fuente más pequeño para botones */
+        padding: 6px 12px; /* Reducir el relleno para los botones */
+        margin: 3px;
+    }
+
+    .welcome-container h1 {
+        font-size: 20px; /* Tamaño de fuente más pequeño para el encabezado */
+    }
+
+    .welcome-container p {
+        font-size: 12px; /* Tamaño de fuente más pequeño para el párrafo */
+    }
+
+    /* Navbar */
+    .stickynav {
+        display: none; /* Ocultar navbar en smartphone */
+    }
+
+    /* Contenido principal */
+    .carousel-caption h3 {
+        font-size: 24px;
+    }
+    .carousel-caption p {
+        font-size: 14px;
+    }
+    .merch-container h2 {
+        font-size: 24px;
+    }
+    .merch-container p {
+        font-size: 12px;
+    }
+    .productos-container {
+        gap: 15px;
+    }
+    .info p {
+        font-size: 12px;
+    }
+    #about_us p {
+        font-size: 12px;
+    }
+    footer h2 {
+        font-size: 18px;
+    }
+    footer p {
+        font-size: 12px;
+    }
+    
+}
